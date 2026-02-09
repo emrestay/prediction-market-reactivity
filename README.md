@@ -2,7 +2,7 @@
 
 A simple Yes/No prediction market that demonstrates **Somnia Reactivity** for both on-chain automation and off-chain real-time monitoring.
 
-**Live Demo:** [prediction-market.vercel.app](https://prediction-market.vercel.app) _(update after deploy)_
+**Live Demo:** [https://prediction-market-reactivity.vercel.app/](https://prediction-market-reactivity.vercel.app/) 
 
 ## How It Works
 
@@ -66,7 +66,7 @@ prediction-market/
 
 - Node.js 20+
 - MetaMask (for the frontend)
-- Somnia Testnet wallet with 32+ STT ([faucet](https://docs.somnia.network/developer/network-info))
+- Somnia Testnet wallet with 32+ STT 
 
 ### 1. Install & Compile
 
@@ -193,4 +193,3 @@ wsClient.watchContractEvent({
 ## Links
 
 - [Somnia Reactivity Docs](https://docs.somnia.network/developer/reactivity)
-- [Somnia Testnet Explorer](https://somnia-testnet.socialscan.io)

@@ -173,7 +173,6 @@ wsClient.watchContractEvent({
 | Issue | Cause | Fix |
 |---|---|---|
 | Handler reverts → infinite retry | `isGuaranteed: true` retries on revert | Wrap external calls in `try/catch` |
-| Gas limit too low | Somnia EVM (prague target) has higher gas costs | Set `gasLimit: 2_000_000n` (estimate first) |
 | `distribute()` fails from handler | 500K gas wasn't enough for storage + ETH transfers | Increased to 2M based on `estimateContractGas` |
 
 ## Deployed Contracts (Somnia Testnet)
